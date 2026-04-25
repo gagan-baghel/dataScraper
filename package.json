@@ -1,0 +1,25 @@
+{
+  "name": "scraper",
+  "version": "1.0.0",
+  "description": "Production-ready Apple device scraper for mobilemonster.com.au",
+  "main": "src/index.js",
+  "scripts": {
+    "scrape": "node src/index.js",
+    "rebuild": "node src/rebuild.js",
+    "setup:browsers": "npx playwright install chromium",
+    "validate": "node src/validate.js",
+    "inspect:sample": "node scripts/inspect-sample.js"
+  },
+  "keywords": [],
+  "author": "OpenAI Codex",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.15.2",
+    "cheerio": "^1.2.0",
+    "csv-stringify": "^6.7.0",
+    "exceljs": "^4.4.0",
+    "p-limit": "^7.3.0",
+    "playwright": "^1.59.1"
+  }
+}

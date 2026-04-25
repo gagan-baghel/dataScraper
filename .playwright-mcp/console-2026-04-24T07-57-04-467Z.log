@@ -1,0 +1,47 @@
+[    4257ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at ba (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:30895)
+    at Xu (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:32200)
+    at m1 (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:105302)
+    at on (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:116403)
+    at ps (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:115669)
+    at E1 (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:115581)
+    at z1 (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:115441)
+    at js (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:111278)
+    at Is (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:121165)
+    at MessagePort.C (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:9:1610)
+[    4238ms] [LOG] Checking email login... @ https://mobilemonster.com.au/assets/App-BX1KzHUc.js:0
+[    4250ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-mu0SC55I.woff2 @ https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js:20
+[    4250ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/opensans/v44/memtYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWqWuU6FxZCJgg.woff2 @ https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js:20
+[    4251ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/changaone/v22/xfu00W3wXn3QLUJXhzq42AHiuZXYO68.woff2 @ https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js:20
+[    4251ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/changaone/v22/xfu20W3wXn3QLUJXhzq42ATSu5_fGa3YSg.woff2 @ https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js:20
+[    4251ms] [INFO] Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2 @ https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js:20
+[    5811ms] [LOG] {devices: Array(0), res: Object} @ https://mobilemonster.com.au/assets/App-BX1KzHUc.js:0
+[    5980ms] [LOG] %cMobileMonster background-color: #731caf; color: white;padding: 10px; font-style: italic; border: 5px solid #61bb47; font-size: 2em; @ https://hasnaink007.github.io/mobile-monster/js/global_script.js:1
+[    7643ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[    7644ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[    7644ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[    7644ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[    9333ms] [LOG] [Veritonic] Initializing... @ https://cdn.veritonic.com/static/vpr.min.js:0
+[   12554ms] [LOG] Country API response: {ip: 152.59.48.84, country: IN} @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:1201
+[   86074ms] [ERROR] Access to fetch at 'https://api.mobilemonster.com.au/request/get_faults_data?device_id=1639405749257x533450464815682560' from origin 'https://mobilemonster.com.au' has been blocked by CORS policy: The value of the 'Access-Control-Allow-Credentials' header in the response is '' which must be 'true' when the request's credentials mode is 'include'. @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[   86077ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.mobilemonster.com.au/request/get_faults_data?device_id=1639405749257x533450464815682560:0
+[  116797ms] [LOG] %cMobileMonster background-color: #731caf; color: white;padding: 10px; font-style: italic; border: 5px solid #61bb47; font-size: 2em; @ https://hasnaink007.github.io/mobile-monster/js/global_script.js:1
+[  116802ms] [LOG] [Veritonic] Initializing... @ https://cdn.veritonic.com/static/vpr.min.js:0
+[  116811ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[  116811ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[  116811ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "new-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[  116811ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:0
+[  117030ms] Error: Minified React error #418; visit https://react.dev/errors/418?args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.
+    at ba (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:30895)
+    at Xu (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:32200)
+    at m1 (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:105302)
+    at on (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:116403)
+    at ps (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:115669)
+    at E1 (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:115581)
+    at z1 (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:115441)
+    at js (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:111278)
+    at Is (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:32:121165)
+    at MessagePort.C (https://mobilemonster.com.au/assets/entry.client-BpW9YnqK.js:9:1610)
+[  117031ms] [LOG] Checking email login... @ https://mobilemonster.com.au/assets/App-BX1KzHUc.js:0
+[  117867ms] [LOG] Country API response: {ip: 152.59.48.84, country: IN} @ https://mobilemonster.com.au/sell-your-phone/apple/mobiles/iphone-11/iphone-11-128gb:1201
+[  118101ms] [LOG] {devices: Array(0), res: Object} @ https://mobilemonster.com.au/assets/App-BX1KzHUc.js:0
